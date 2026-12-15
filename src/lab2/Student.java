@@ -1,5 +1,3 @@
-import java.util.Comparator;
-
 public class Student {
     private final String name;
     private final int age;
@@ -15,11 +13,5 @@ public class Student {
 
     public int getAge() {
         return age;
-    }
-
-    public int compareTo(Student o) {
-        return Comparator.comparing(Student::getName)
-                .thenComparing(Student::getAge)
-                .compare(this, o);
     }
 }
